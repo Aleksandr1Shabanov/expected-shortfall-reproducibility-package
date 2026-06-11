@@ -1,0 +1,6 @@
+model,label,mean_fz_score
+daily_no_vix,Daily QR without VIX,1.0870748941094759
+dailyqr,Daily QR with VIX,0.9933691304974483
+weekly,Daily QR + weekly VIX,0.9831086615120335
+slope,Daily QR + monthly slope,1.0073511019998054
+mixed,Full low-frequency-state model,0.9899796230318231
